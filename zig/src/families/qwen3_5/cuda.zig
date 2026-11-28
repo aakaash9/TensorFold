@@ -127,3 +127,7 @@ test {
 test {
     _ = @import("cuda_prefill_adapter_test.zig");
 }
+
+test {
+    _ = @import("cuda_modelopt_prompt_test.zig");
+}
