@@ -1,0 +1,21 @@
+{
+  "pr": 7814,
+  "base": "82540a56653177c0a70dfc904b0ecdd8fc661418",
+  "head": "539306b982292fcfbaf05d32ea08788cd5087018",
+  "merge_tree": "4a0bdf2c6a0bbf0589b879b05f1416dbbbc311d2",
+  "local_merge": "b0e0f980b5bb827445ca165a394d3b0dd78d18dc",
+  "context": 1048576,
+  "format": "TFQ Balanced",
+  "modes": [
+    "default"
+  ],
+  "build": [
+    "zig",
+    "build",
+    "-Dgpu=spark",
+    "-Dnvcc=/usr/local/cuda/bin/nvcc",
+    "-j7",
+    "--summary",
+    "all"
+  ]
+}

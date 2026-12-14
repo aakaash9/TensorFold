@@ -1,0 +1,24 @@
+N/A  cuda affine4 MLP128 replacement bits: cluster path needs sm_90 or newer, this GPU is sm_121
+N/A  cuda affine4 MLP128 FP64: cluster path needs sm_90 or newer, this GPU is sm_121
+info: int4 kernels: prompt gate/up a block a 64-row item, prompt down 96 blocks
+PASS nonfinite cuda Qwen4 MoE route production: the stated rule holds: NaNs rank first, ties keep lower IDs, undefined normalizations produce NaN weights
+PASS repeat cuda Qwen4 MoE route production: five runs byte-identical (192 bytes), inputs and guards untouched, no overlap
+PASS shapes cuda Qwen4 MoE route production: 6 shapes exact by its own check (worst 0.000 of the bound), 0 edges refused by the kernel
+PASS sums cuda Qwen4 MoE route production: exact sums at k 8, where fp16 sums would miss by infx and bf16 by infx
+FAIL nonfinite cuda Qwen4 MoE route bad_nan: normalized expert weights differ
+CONTROL cuda Qwen4 MoE route bad_nan: red at nonfinite, as planted
+FAIL repeat cuda Qwen4 MoE route bad_repeat: 4 of 4 repeats differ from the first run's bytes, first at byte 0
+CONTROL cuda Qwen4 MoE route bad_repeat: red at repeat, as planted
+FAIL shapes cuda Qwen4 MoE route bad_tail: at 4x256x8: ordered expert IDs differ
+CONTROL cuda Qwen4 MoE route bad_tail: red at shapes, as planted
+FAIL sums cuda Qwen4 MoE route bad_sums: infx over its exact-sum bound at k 8: not fp32 sums (fp16 would miss infx, bf16 infx)
+CONTROL cuda Qwen4 MoE route bad_sums: red at sums, as planted
+PASS limits live sm_121 most shared bytes a block (opt-in): the driver says 101376, the table 101376
+PASS limits live sm_121 threads a block: the driver says 1024, the table 1024
+INFO limits live: images built by nvcc 13.0, checked against nvcc 13.0's records
+PASS limits live qwen4_hc q4_route: 256 threads launched, the driver allows 256; 32 registers, 1088 + 0 shared bytes (recorded 32, 1088)
+PASS limits live qwen4_hc q4_route_bad_nan: 256 threads launched, the driver allows 256; 32 registers, 1088 + 0 shared bytes (recorded 32, 1088)
+PASS limits live qwen4_hc q4_route_bad_repeat: 256 threads launched, the driver allows 256; 32 registers, 1088 + 0 shared bytes (recorded 32, 1088)
+PASS limits live qwen4_hc q4_route_bad_tail: 256 threads launched, the driver allows 256; 31 registers, 1088 + 0 shared bytes (recorded 31, 1088)
+PASS limits live qwen4_hc q4_route_bad_sums: 256 threads launched, the driver allows 256; 32 registers, 1088 + 0 shared bytes (recorded 32, 1088)
+(filtered) SUMMARY 1 kernels: 1 pass gates 1-4, 0 fail, 0 known findings; 4 controls: 4 red as planted, 0 missed; 0 limit problems; gates 101 ms, limits 0 ms

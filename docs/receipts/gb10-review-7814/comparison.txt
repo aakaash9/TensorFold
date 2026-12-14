@@ -1,0 +1,13 @@
+7814 (filtered) SUMMARY 1 kernels: 1 pass gates 1-4, 0 fail, 0 known findings; 4 controls: 4 red as planted, 0 missed; 0 limit problems; gates 101 ms, limits 0 ms
+rows=65536 NaN_inputs=648604 picks=524288 id_diffs=0 weight_diffs=0 invalid_ids=0 signed_zero_and_NaN_ties=pass
+Three lanes, 12 requests per arm matched solo, serial and main
+default
+Matching byte digests {'router': 2720, 'ids': 2720, 'weights': 2720, 'logits': 59} bytes {'router': 6328320, 'ids': 395520, 'weights': 197760, 'logits': 36254720}
+Logit rows 73
+base warm reuse 48
+head warm reuse 48
+Lanes 1 matched 7
+Lanes 2 matched 8
+Cold 2048 TTFT [29.056, 27.969]
+ABBA {'mean_base_tok_s': 23.292, 'mean_head_tok_s': 24.169, 'gain_pct': 3.765, 'base_noise_pct': 1.654}
+PASS exactness

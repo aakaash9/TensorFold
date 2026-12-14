@@ -1,0 +1,18 @@
+concurrency.out PASS three lanes
+panel-default-1-base.out healthy balanced-base-1
+panel-default-1-base.out PASS balanced-base-1
+panel-default-1-base.out exit 0 min free 53.60377502441406
+panel-default-1-head.out healthy balanced-head-1
+panel-default-1-head.out PASS balanced-head-1
+panel-default-1-head.out exit 0 min free 61.536773681640625
+panel-default-2-base.out healthy balanced-base-2
+panel-default-2-base.out disconnect: first streamed content
+panel-default-2-base.out PASS balanced-base-2
+panel-default-2-base.out exit 0 min free 34.07587432861328
+panel-default-2-head.out healthy balanced-head-2
+panel-default-2-head.out disconnect: first streamed content
+panel-default-2-head.out PASS balanced-head-2
+panel-default-2-head.out exit 0 min free 33.383934020996094
+perf-default.out PASS perf-receipt 51404a452dabe88c (golden=no, signed=no)
+perf-default.out PASS perf-receipt 51404a452dabe88c (golden=no, signed=no)
+perf-default.out speed gate passed

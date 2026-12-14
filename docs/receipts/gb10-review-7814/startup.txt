@@ -1,0 +1,30 @@
+base-concurrent-3.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: copies only; context: 1048576; loaded in 15.0s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+base-default-cold-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 22.2s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+head-concurrent-3.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: copies only; context: 1048576; loaded in 25.0s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+head-default-cold-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 12.0s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+tracebase-default-trace-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 12.1s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+tracehead-default-trace-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 12.3s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-default/balanced-base-1.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 21.3s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-default/balanced-base-2.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.3s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-default/balanced-head-1.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 12.5s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-default/balanced-head-2.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 13.2s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
