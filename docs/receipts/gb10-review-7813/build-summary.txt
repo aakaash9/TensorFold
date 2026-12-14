@@ -1,0 +1,34 @@
+base-build.log
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+Build Summary: 230/230 steps succeeded
+   +- compile exe tensorfold-native safe native success 5m MaxRSS:10G
+head-build.log
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+Build Summary: 230/230 steps succeeded
+   +- compile exe tensorfold-native safe native success 5m MaxRSS:10G
+tracebase-build.log
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+Build Summary: 230/230 steps succeeded
+   +- compile exe tensorfold-native safe native success 5m MaxRSS:10G
+tracehead-build.log
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+   +- compile exe tensorfold-native safe native
+Build Summary: 230/230 steps succeeded
+   +- compile exe tensorfold-native safe native success 5m MaxRSS:10G
+host-tests.log
+Build Summary: 55/55 steps succeeded; 488/488 tests passed

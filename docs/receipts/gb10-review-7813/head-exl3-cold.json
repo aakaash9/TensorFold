@@ -1,0 +1,30 @@
+[
+ {
+  "tokens": 16,
+  "prompt_tokens": 2048,
+  "token_sha256": "f0a22a5c4d108118b5a9ffcb3455a7875bc60a905556bbddfaa8019b1d69d4ad",
+  "output_sha256": "f5ce5f11f3d1aa41e627121f5613dfdc6dc5b242ca65aadadf77346ec97a5cbe",
+  "cached_tokens": 0,
+  "ttft_s": 10.157934683025815,
+  "size": 2048,
+  "temperature": 0,
+  "draft": true,
+  "seed": 1234,
+  "trace": [],
+  "packed": {}
+ },
+ {
+  "tokens": 16,
+  "prompt_tokens": 8192,
+  "token_sha256": "bee1527904512659caa36a387cfab4a97756de7aad8c1b56e0f21450601e332a",
+  "output_sha256": "12ec099bab338536afb7a828d8cd051386be4cac4e2e2faadd2b16767c95b0b5",
+  "cached_tokens": 0,
+  "ttft_s": 41.37262613198254,
+  "size": 8192,
+  "temperature": 0,
+  "draft": true,
+  "seed": 1234,
+  "trace": [],
+  "packed": {}
+ }
+]

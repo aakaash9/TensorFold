@@ -1,0 +1,25 @@
+exl3 1 lanes 7 matched per arm
+exl3 2 lanes 8 matched per arm
+(17, 0.8) pr False (0, 1, 0, 17) 80 80 80 0 0
+(17, 0.8) main True (0, 1, 0, 17) 80 80 80 0 0
+(17, 0.8) pr True (6, 7, 7, 13) 80 64 64 0 0
+(41, 0.8) pr False (0, 1, 0, 34) 164 164 164 0 0
+(41, 0.8) main True (0, 1, 0, 14) 164 84 84 0 0
+(41, 0.8) pr True (2, 3, 3, 11) 164 72 72 0 0
+(79, 0.6) pr False (0, 1, 0, 28) 132 132 132 0 0
+(79, 0.6) main True (0, 1, 0, 28) 132 132 132 0 0
+(79, 0.6) pr True (13, 14, 14, 23) 132 112 112 0 0
+(64, 0) pr False (0, 1, 0, 35) 168 168 168 0 0
+(64, 0) main True (0, 1, 0, 35) 168 168 168 0 0
+(64, 0) pr True (5, 6, 9, 19) 168 104 104 0 0
+(519, 0.8) pr False (0, 1, 0, 40) 164 164 164 0 0
+(519, 0.8) main True (0, 1, 0, 35) 164 144 144 0 0
+(519, 0.8) pr True (0, 1, 0, 35) 164 144 144 0 0
+(519, 0.8) main True (0, 1, 0, 35) 164 144 144 0 0
+(519, 0.8) pr True (0, 1, 0, 35) 164 144 144 0 0
+{'conv': 279, 'recurrent': 279, 'ple': 279, 'kv': 279, 'logits': 232, 'partial': 26, 'rollback': 37, 'discarded': 33, 'keep': 290}
+exl3-receipt.json {'mean_base_tok_s': 25.152, 'mean_head_tok_s': 38.021, 'gain_pct': 51.162, 'base_noise_pct': 3.92}
+32 joint FP16 projection checks and six wraps passed, pitched checks by half-bit width {12: 11151, 0: 10641, 14: 6549}
+Cold 2048 10.571918452042155 10.157934683025815
+Cold 8192 42.97924596699886 41.37262613198254
+PASS equality

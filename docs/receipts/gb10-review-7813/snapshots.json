@@ -1,0 +1,40 @@
+{
+  "b1c8344a05564718abe9651296f5f94c9dcec5fe": {
+    "config.json": [
+      4810,
+      "7ac46274f1515d714aac2f15e11cebbb0609f7eadaceaaa6390cdc31eb548d5f"
+    ],
+    "model-00001-of-00004.safetensors": [
+      8254536813,
+      "76b8485d19dedb68eeb501a8d9f9bb3be8f224ff138021063cabb73b6b1060e1"
+    ],
+    "model-00002-of-00004.safetensors": [
+      8298237365,
+      "c0c39a8aa6332645362a03e4fe736a4a4577f8aabadc154a36c86109b161a004"
+    ],
+    "model-00003-of-00004.safetensors": [
+      7175805889,
+      "05ab99ee64852dea442a57e64f10682ac97bb2d2467fea9d096a95b6aaa2d239"
+    ],
+    "model-00004-of-00004.safetensors": [
+      2593726972,
+      "dec542a145fe9321a75dd2c0e38835c6851cd51f12edfe5c649831e77dbe4b27"
+    ],
+    "model.safetensors.index.json": [
+      13544191,
+      "c8c22b893913a345572b3c8aeb209e46f50d4adf9f88decfc417ebbd7d20f918"
+    ],
+    "ngram_embedding.safetensors": [
+      20800491544,
+      "6250caaf5ddfde094eabcffbf0ae712029b85b2d9a01a951d0ba9c5e9427ee13"
+    ],
+    "quantization_config.json": [
+      40520236,
+      "fdfc1e1c1f6bd5ebe0db7a79cfed483a29cc417574198cbc3b0fa7f34df56be5"
+    ],
+    "tokenizer.json": [
+      13305274,
+      "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+    ]
+  }
+}

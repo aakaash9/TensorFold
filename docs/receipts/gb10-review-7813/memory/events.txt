@@ -1,0 +1,10 @@
+PASS exl3-base-1
+exit 0 min free 69.49966430664062
+PASS exl3-head-1
+exit 0 min free 64.97232818603516
+disconnect: first streamed content
+PASS exl3-base-2
+exit 0 min free 44.761592864990234
+disconnect: first streamed content
+PASS exl3-head-2
+exit 0 min free 37.96992874145508

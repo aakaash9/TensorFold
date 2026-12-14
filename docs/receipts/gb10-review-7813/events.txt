@@ -1,0 +1,17 @@
+perf-exl3.out PASS perf-receipt 2bab5e8748394570 (golden=no, signed=no)
+perf-exl3.out PASS perf-receipt 2bab5e8748394570 (golden=no, signed=no)
+perf-exl3.out speed gate passed
+check.log healthy exl3-base-1
+check.log PASS exl3-base-1
+check.log exit 0 min free 67.58467864990234
+check.log healthy exl3-head-1
+check.log PASS exl3-head-1
+check.log exit 0 min free 63.392677307128906
+check.log healthy exl3-base-2
+check.log disconnect: first streamed content
+check.log PASS exl3-base-2
+check.log exit 0 min free 43.39906692504883
+check.log healthy exl3-head-2
+check.log disconnect: first streamed content
+check.log PASS exl3-head-2
+check.log exit 0 min free 34.31581115722656
