@@ -1,0 +1,29 @@
+test-dspark16-contract
+test-dspark16-contract
+PASS nonfinite tf_ds16_set_pos: the stated rule holds: two integer position words
+PASS repeat tf_ds16_set_pos: five runs byte-identical (8 bytes), inputs and guards untouched, no overlap
+PASS shapes tf_ds16_set_pos: 2 shapes exact by its own check (worst 0.000 of the bound), 0 edges refused by the kernel
+FAIL shapes tf_ds16_set_pos: at 1x2x0: position words changed
+CONTROL tf_ds16_set_pos: red at shapes, as planted
+PASS nonfinite tf_ds16_fill_embeddings: the stated rule holds: every BF16 bit including NaN payloads
+PASS repeat tf_ds16_fill_embeddings: five runs byte-identical (8192 bytes), inputs and guards untouched, no overlap
+PASS shapes tf_ds16_fill_embeddings: 15 shapes exact by its own check (worst 0.000 of the bound), 0 edges refused by the kernel
+FAIL shapes tf_ds16_fill_embeddings: at 2x2048x1: row changed
+CONTROL tf_ds16_fill_embeddings: red at shapes, as planted
+FAIL nonfinite tf_ds16_fill_embeddings: row changed
+CONTROL tf_ds16_fill_embeddings: red at nonfinite, as planted
+FAIL repeat tf_ds16_fill_embeddings: a run wrote outside its outputs
+CONTROL tf_ds16_fill_embeddings: red at repeat, as planted
+PASS nonfinite DSpark-16 restored BF16 ring: the stated rule holds: same bytes as original including exceptional Q, K and V
+PASS repeat DSpark-16 restored BF16 ring: five runs byte-identical (266240 bytes), inputs and guards untouched, no overlap
+PASS shapes DSpark-16 restored BF16 ring: 150 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+PASS sums DSpark-16 restored BF16 ring: exact sums at k 2047, where fp16 sums would miss by infx and bf16 by 16628x
+FAIL shapes DSpark-16 restored BF16 ring: at 2x2039x17 its bytes differ from ALDRISE on reindexed pre-rotated keys's from byte 0
+CONTROL DSpark-16 restored BF16 ring: red at shapes, as planted
+FAIL sums DSpark-16 restored BF16 ring: infx over its exact-sum bound at k 2047: not fp32 sums (fp16 would miss infx, bf16 16628x)
+CONTROL DSpark-16 restored BF16 ring: red at sums, as planted
+SUMMARY DSpark-16 CUDA sm_121: 3/3 kernels, 6/6 controls, 30 launch records, 1/1 limit control
+Build Summary: 242/242 steps succeeded; 2/2 tests passed
+test-dspark16-contract success
+test-dspark16-abi success
++- run test 2 pass (2 total) 76ms MaxRSS:224M
