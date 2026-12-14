@@ -1,0 +1,34 @@
+panel-check.out healthy ultra-base-1
+panel-check.out PASS ultra-base-1
+panel-check.out exit 0 min free 63.97883605957031
+panel-check.out healthy ultra-head-1
+panel-check.out PASS ultra-head-1
+panel-check.out exit 0 min free 62.6069221496582
+panel-check.out healthy ultra-base-2
+panel-check.out disconnect: first streamed content
+panel-check.out PASS ultra-base-2
+panel-check.out exit 0 min free 38.09830856323242
+panel-check.out healthy ultra-head-2
+panel-check.out disconnect: first streamed content
+panel-check.out PASS ultra-head-2
+panel-check.out exit 0 min free 38.257476806640625
+pass2.out PASS perf-receipt 31d8c76fbec7913b (golden=no, signed=no)
+pass2.out PASS perf-receipt 31d8c76fbec7913b (golden=no, signed=no)
+pass2.out speed gate passed
+perf-1.out PASS perf-receipt dc4867942bbd3de3 (golden=no, signed=no)
+perf-1.out PASS perf-receipt dc4867942bbd3de3 (golden=no, signed=no)
+perf-1.out speed gate passed
+panel-check.out healthy ultra-base-1
+panel-check.out PASS ultra-base-1
+panel-check.out exit 0 min free 63.97883605957031
+panel-check.out healthy ultra-head-1
+panel-check.out PASS ultra-head-1
+panel-check.out exit 0 min free 62.6069221496582
+panel-check.out healthy ultra-base-2
+panel-check.out disconnect: first streamed content
+panel-check.out PASS ultra-base-2
+panel-check.out exit 0 min free 38.09830856323242
+panel-check.out healthy ultra-head-2
+panel-check.out disconnect: first streamed content
+panel-check.out PASS ultra-head-2
+panel-check.out exit 0 min free 38.257476806640625

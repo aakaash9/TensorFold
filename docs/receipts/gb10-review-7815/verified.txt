@@ -1,0 +1,11 @@
+ultra 1 lanes 7 matched per arm
+ultra 2 lanes 8 matched per arm
+Matched hashes {'logits': 69, 'conv': 79, 'recurrent': 79, 'ple': 79, 'kv': 93}
+Partial target commits 6
+Frame, KV and snapshot payloads matched across all 7 checkpoints
+Cold 2K 29.17018635896966 28.528293209034018
+pass1-receipt.json {'mean_base_tok_s': 22.944, 'mean_head_tok_s': 23.45, 'gain_pct': 2.208, 'base_noise_pct': 1.343}
+pass2-receipt.json {'mean_base_tok_s': 23.226, 'mean_head_tok_s': 23.504, 'gain_pct': 1.197, 'base_noise_pct': 0.423}
+PASS equality
+Balanced matched Counter({'kv': 97, 'conv': 81, 'recurrent': 81, 'ple': 81, 'logits': 73})
+balanced-receipt.json {'mean_base_tok_s': 23.429, 'mean_head_tok_s': 24.008, 'gain_pct': 2.473, 'base_noise_pct': 1.6}
