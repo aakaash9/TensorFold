@@ -13,10 +13,7 @@ pub fn Ops(comptime G: type) type {
         const Self = @This();
         pub const Tensor = Scratch.Tensor;
         pub const EmbedPatch = struct { dst_row: usize, src: B.Buffer, src_row: usize, count: usize };
-        pub const FusedArgmax = struct {
-            out_buffer: B.Buffer,
-            out_offset: usize,
-        };
+        pub const FusedArgmax = struct { out_buffer: B.Buffer, out_offset: usize };
         gpu: *G,
         model: *Model,
         scratch: *Scratch,
@@ -43,13 +40,6 @@ pub fn Ops(comptime G: type) type {
             const sink = o.trace orelse return;
             var buffer: [192]u8 = undefined;
             try sink.tensor(try @import("node_trace.zig").label(&buffer, layer, scope, node), x);
-        }
-        fn hcScope(b: graph.Boundary) []const u8 {
-            return switch (b) {
-                .readout => "model.hyper_connection_mixer",
-                .attention => "attn_hyper_connection",
-                .mlp => "mlp_hyper_connection",
-            };
         }
         pub fn at(o: *Self, group: Group) !void {
             if (comptime !@hasDecl(G, "profileCut")) return;
@@ -178,7 +168,7 @@ pub fn Ops(comptime G: type) type {
             const out = try o.take(h.rows, h.width);
             try o.gpu.hcNorm(o.hc(layer, b).norm, h, sums, out, eps);
             o.trace_layer = if (b == .readout) null else layer;
-            o.trace_scope = hcScope(b);
+            o.trace_scope = @import("node_trace.zig").hcScope(b);
             try o.note(o.trace_layer, o.trace_scope, "sums", sums);
             try o.note(o.trace_layer, o.trace_scope, "norm", out);
             if (b == .readout) if (o.taps) |taps| {
@@ -194,7 +184,7 @@ pub fn Ops(comptime G: type) type {
                 .inject => h.inject orelse return error.Qwen4InjectionMissing,
                 else => return error.Qwen4ProjectionRole,
             }, x);
-            try o.note(if (b == .readout) null else layer, hcScope(b), if (p == .inject) "raw_inject" else @tagName(p), out);
+            try o.note(if (b == .readout) null else layer, @import("node_trace.zig").hcScope(b), if (p == .inject) "raw_inject" else @tagName(p), out);
             return out;
         }
         pub fn hcActivate(o: *Self, x: Tensor, streams: usize) !Tensor {
@@ -259,7 +249,7 @@ pub fn Ops(comptime G: type) type {
             try o.at(o.part);
             o.boundary = b;
             o.trace_layer = if (b == .readout) null else layer;
-            o.trace_scope = hcScope(b);
+            o.trace_scope = @import("node_trace.zig").hcScope(b);
             const mark = o.scratch.used;
             const low = try o.take(h.rows, o.model.c.lowrank);
             const mixed = try o.take(h.rows, o.model.c.hidden);
@@ -339,6 +329,10 @@ pub fn Ops(comptime G: type) type {
         }
         /// Different quantization recipes project separately; queue-ordered row copies form the kernel's input pack.
         pub fn pack(o: *Self, x: Tensor, matrices: []const Model.Matrix) !Tensor {
+            return o.packColumns(x, matrices, matrices.len > 0 and matrices[0].exl3_halves != 0);
+        }
+        /// A multirow EXL3 input or an MTP cache pass can pack each product with one pitched device copy.
+        pub fn packColumns(o: *Self, x: Tensor, matrices: []const Model.Matrix, pitched: bool) !Tensor {
             var width: usize = 0;
             for (matrices) |m| width = try std.math.add(usize, width, @intCast(m.params.n));
             const out = try o.take(x.rows, width);
@@ -360,7 +354,11 @@ pub fn Ops(comptime G: type) type {
             var col: usize = 0;
             for (matrices) |m| {
                 const y = try o.project(m, x);
-                for (0..x.rows) |r| try o.scratch.backend.copy(out.buffer, out.offset + (r * width + col) * 2, y.buffer, y.offset + r * y.width * 2, y.width * 2);
+                if (@hasDecl(G, "copyPacked") and pitched and o.trace == null) {
+                    try o.gpu.copyPacked(out, col, y);
+                } else {
+                    for (0..x.rows) |r| try o.scratch.backend.copy(out.buffer, out.offset + (r * width + col) * 2, y.buffer, y.offset + r * y.width * 2, y.width * 2);
+                }
                 col += y.width;
                 try o.scratch.rewind(mark);
             }
