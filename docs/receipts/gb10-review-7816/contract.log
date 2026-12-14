@@ -1,0 +1,173 @@
+N/A  cuda affine4 MLP128 replacement bits: cluster path needs sm_90 or newer, this GPU is sm_121
+N/A  cuda affine4 MLP128 FP64: cluster path needs sm_90 or newer, this GPU is sm_121
+info: int4 kernels: prompt gate/up a block a 64-row item, prompt down 96 blocks
+PASS nonfinite qwen4_hc tf_qwen4_hcn_downact_k256 (bf16): the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_hc tf_qwen4_hcn_downact_k256 (bf16): five runs byte-identical (512 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_hc tf_qwen4_hcn_downact_k256 (bf16): 5 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_hc tf_qwen4_hcn_downact_k256 (bf16): declares none sums
+PASS nonfinite qwen4_hc tf_qwen4_hcn_downact_k256 (mlx8): the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_hc tf_qwen4_hcn_downact_k256 (mlx8): five runs byte-identical (512 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_hc tf_qwen4_hcn_downact_k256 (mlx8): 5 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_hc tf_qwen4_hcn_downact_k256 (mlx8): declares none sums
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_k256 (bf16): the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_k256 (bf16): five runs byte-identical (4096 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_k256 (bf16): 5 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_k256 (bf16): declares none sums
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_k256 (mlx8): the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_k256 (mlx8): five runs byte-identical (4096 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_k256 (mlx8): 5 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_k256 (mlx8): declares none sums
+FAIL shapes control: tf_qwen4_hcn_downact_k256_bad_sums rounding BF16 weight partials: at 1x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 0
+CONTROL control: tf_qwen4_hcn_downact_k256_bad_sums rounding BF16 weight partials: red at shapes, as planted
+FAIL shapes control: tf_qwen4_hcn_downact_k256_bad_sums rounding group partials to bf16: at 1x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 6
+CONTROL control: tf_qwen4_hcn_downact_k256_bad_sums rounding group partials to bf16: red at shapes, as planted
+FAIL shapes control: tf_qwen4_hcn_upmix_k256_raw gating up rows before bf16 rounding: at 1x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 38
+CONTROL control: tf_qwen4_hcn_upmix_k256_raw gating up rows before bf16 rounding: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_bf16_m1: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_bf16_m1: five runs byte-identical (520 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_bf16_m1: 1 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_bf16_m1: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_bf16_m1 missing output: at 1x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 518
+CONTROL control: tf_qwen4_hcn_downinj_bf16_m1 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_bf16_m2: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_bf16_m2: five runs byte-identical (1040 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_bf16_m2: 1 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_bf16_m2: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_bf16_m2 missing output: at 2x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 1030
+CONTROL control: tf_qwen4_hcn_downinj_bf16_m2 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_bf16_m4: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_bf16_m4: five runs byte-identical (2080 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_bf16_m4: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_bf16_m4: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_bf16_m4 missing output: at 4x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 2054
+CONTROL control: tf_qwen4_hcn_downinj_bf16_m4 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_bf16_m8: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_bf16_m8: five runs byte-identical (4160 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_bf16_m8: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_bf16_m8: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_bf16_m8 missing output: at 8x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 4102
+CONTROL control: tf_qwen4_hcn_downinj_bf16_m8 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_bf16_m16: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_bf16_m16: five runs byte-identical (8320 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_bf16_m16: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_bf16_m16: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_bf16_m16 missing output: at 16x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 8198
+CONTROL control: tf_qwen4_hcn_downinj_bf16_m16 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_bf16_m1: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_bf16_m1: five runs byte-identical (4096 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_bf16_m1: 1 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_bf16_m1: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_bf16_m1 missing output: at 1x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_bf16_m1 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_bf16_m2: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_bf16_m2: five runs byte-identical (8192 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_bf16_m2: 1 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_bf16_m2: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_bf16_m2 missing output: at 2x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_bf16_m2 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_bf16_m4: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_bf16_m4: five runs byte-identical (16384 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_bf16_m4: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_bf16_m4: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_bf16_m4 missing output: at 4x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_bf16_m4 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_bf16_m8: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_bf16_m8: five runs byte-identical (32768 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_bf16_m8: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_bf16_m8: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_bf16_m8 missing output: at 8x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_bf16_m8 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_bf16_m16: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_bf16_m16: five runs byte-identical (65536 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_bf16_m16: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_bf16_m16: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_bf16_m16 missing output: at 16x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_bf16_m16 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_f16_m1: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_f16_m1: five runs byte-identical (520 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_f16_m1: 1 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_f16_m1: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_f16_m1 missing output: at 1x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 518
+CONTROL control: tf_qwen4_hcn_downinj_f16_m1 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_f16_m2: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_f16_m2: five runs byte-identical (1040 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_f16_m2: 1 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_f16_m2: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_f16_m2 missing output: at 2x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 1030
+CONTROL control: tf_qwen4_hcn_downinj_f16_m2 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_f16_m4: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_f16_m4: five runs byte-identical (2080 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_f16_m4: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_f16_m4: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_f16_m4 missing output: at 4x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 2054
+CONTROL control: tf_qwen4_hcn_downinj_f16_m4 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_f16_m8: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_f16_m8: five runs byte-identical (4160 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_f16_m8: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_f16_m8: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_f16_m8 missing output: at 8x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 4102
+CONTROL control: tf_qwen4_hcn_downinj_f16_m8 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_downinj_f16_m16: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_downinj_f16_m16: five runs byte-identical (8320 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_downinj_f16_m16: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_downinj_f16_m16: declares none sums
+FAIL shapes control: tf_qwen4_hcn_downinj_f16_m16 missing output: at 16x2048x256 its bytes differ from tf_qwen4_projection then qwen4_hc_activation's from byte 8198
+CONTROL control: tf_qwen4_hcn_downinj_f16_m16 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_f16_m1: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_f16_m1: five runs byte-identical (4096 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_f16_m1: 1 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_f16_m1: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_f16_m1 missing output: at 1x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_f16_m1 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_f16_m2: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_f16_m2: five runs byte-identical (8192 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_f16_m2: 1 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_f16_m2: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_f16_m2 missing output: at 2x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_f16_m2 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_f16_m4: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_f16_m4: five runs byte-identical (16384 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_f16_m4: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_f16_m4: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_f16_m4 missing output: at 4x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_f16_m4 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_f16_m8: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_f16_m8: five runs byte-identical (32768 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_f16_m8: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_f16_m8: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_f16_m8 missing output: at 8x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_f16_m8 missing output: red at shapes, as planted
+PASS nonfinite qwen4_projection tf_qwen4_hcn_upmix_f16_m16: the stated rule holds: every output byte equal to the launches it replaces, planted non-finite rows included
+PASS repeat qwen4_projection tf_qwen4_hcn_upmix_f16_m16: five runs byte-identical (65536 bytes), inputs and guards untouched, no overlap
+PASS shapes qwen4_projection tf_qwen4_hcn_upmix_f16_m16: 2 shapes bit-equal to the kernel it replaces (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums qwen4_projection tf_qwen4_hcn_upmix_f16_m16: declares none sums
+FAIL shapes control: tf_qwen4_hcn_upmix_f16_m16 missing output: at 16x2048x256 its bytes differ from tf_qwen4_projection then fn_hc_dense_mix8's from byte 4092
+CONTROL control: tf_qwen4_hcn_upmix_f16_m16 missing output: red at shapes, as planted
+PASS limits live sm_121 most shared bytes a block (opt-in): the driver says 101376, the table 101376
+PASS limits live sm_121 threads a block: the driver says 1024, the table 1024
+INFO limits live: images built by nvcc 13.0, checked against nvcc 13.0's records
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_k256: 256 threads launched, the driver allows 256; 40 registers, 32 + 0 shared bytes (recorded 40, 32)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_k256_raw: 256 threads launched, the driver allows 256; 40 registers, 32 + 0 shared bytes (recorded 40, 32)
+PASS limits live qwen4_hc tf_qwen4_hcn_downact_k256: 256 threads launched, the driver allows 256; 34 registers, 512 + 0 shared bytes (recorded 34, 512)
+PASS limits live qwen4_hc tf_qwen4_hcn_downact_k256_bad_sums: 256 threads launched, the driver allows 256; 34 registers, 512 + 0 shared bytes (recorded 34, 512)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_bf16_m1: 32 threads launched, the driver allows 128; 38 registers, 0 + 0 shared bytes (recorded 38, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_bf16_m16: 32 threads launched, the driver allows 128; 56 registers, 0 + 0 shared bytes (recorded 56, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_bf16_m2: 32 threads launched, the driver allows 128; 40 registers, 0 + 0 shared bytes (recorded 40, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_bf16_m4: 32 threads launched, the driver allows 128; 55 registers, 0 + 0 shared bytes (recorded 55, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_bf16_m8: 32 threads launched, the driver allows 128; 48 registers, 0 + 0 shared bytes (recorded 48, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_f16_m1: 32 threads launched, the driver allows 128; 34 registers, 0 + 0 shared bytes (recorded 34, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_f16_m16: 32 threads launched, the driver allows 128; 56 registers, 0 + 0 shared bytes (recorded 56, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_f16_m2: 32 threads launched, the driver allows 128; 40 registers, 0 + 0 shared bytes (recorded 40, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_f16_m4: 32 threads launched, the driver allows 128; 55 registers, 0 + 0 shared bytes (recorded 55, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_downinj_f16_m8: 32 threads launched, the driver allows 128; 48 registers, 0 + 0 shared bytes (recorded 48, 0)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_bf16_m1: 128 threads launched, the driver allows 128; 36 registers, 32 + 0 shared bytes (recorded 36, 32)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_bf16_m16: 128 threads launched, the driver allows 128; 40 registers, 512 + 0 shared bytes (recorded 40, 512)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_bf16_m2: 128 threads launched, the driver allows 128; 40 registers, 64 + 0 shared bytes (recorded 40, 64)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_bf16_m4: 128 threads launched, the driver allows 128; 40 registers, 128 + 0 shared bytes (recorded 40, 128)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_bf16_m8: 128 threads launched, the driver allows 128; 40 registers, 256 + 0 shared bytes (recorded 40, 256)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_f16_m1: 128 threads launched, the driver allows 128; 34 registers, 32 + 0 shared bytes (recorded 34, 32)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_f16_m16: 128 threads launched, the driver allows 128; 40 registers, 512 + 0 shared bytes (recorded 40, 512)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_f16_m2: 128 threads launched, the driver allows 128; 40 registers, 64 + 0 shared bytes (recorded 40, 64)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_f16_m4: 128 threads launched, the driver allows 128; 40 registers, 128 + 0 shared bytes (recorded 40, 128)
+PASS limits live qwen4_projection tf_qwen4_hcn_upmix_f16_m8: 128 threads launched, the driver allows 128; 40 registers, 256 + 0 shared bytes (recorded 40, 256)
+(filtered) SUMMARY 24 kernels: 24 pass gates 1-4, 0 fail, 0 known findings; 23 controls: 23 red as planted, 0 missed; 0 limit problems; gates 1002 ms, limits 13 ms

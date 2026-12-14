@@ -1,0 +1,9 @@
+mode=bf16 rows=1 microseconds_ABBA 12.291 10.243 10.243 12.291
+mode=bf16 rows=4 microseconds_ABBA 35.369 29.037 28.631 35.812
+mode=bf16 rows=16 microseconds_ABBA 125.212 96.346 98.537 123.226
+mode=bf16 rows=128 microseconds_ABBA 1116.355 832.810 823.901 1112.563
+mode=mlx8 rows=1 microseconds_ABBA 16.384 17.158 15.421 16.384
+mode=mlx8 rows=4 microseconds_ABBA 49.967 49.688 49.073 52.683
+mode=mlx8 rows=16 microseconds_ABBA 195.807 181.686 180.539 193.381
+mode=mlx8 rows=128 microseconds_ABBA 1525.494 1481.613 1460.826 1543.157
+exact 256 cases, output guards intact

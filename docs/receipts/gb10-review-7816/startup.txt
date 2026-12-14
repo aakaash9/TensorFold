@@ -1,0 +1,48 @@
+base-default-cold-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Ultra at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.4s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+base-fast-cold-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Ultra at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 13.5s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+head-default-cold-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Ultra at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.1s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+head-fast-cold-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Ultra at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.2s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+tracebase-default-trace-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Ultra at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.2s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+tracebase-fast-trace-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Ultra at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.2s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+tracehead-default-trace-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Ultra at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 13.8s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+tracehead-fast-trace-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Ultra at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.7s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-default/ultra-base-1.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 32.8s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-default/ultra-base-2.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 16.0s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-default/ultra-head-1.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.2s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-default/ultra-head-2.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.3s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-fast/ultra-base-1.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 13.3s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-fast/ultra-base-2.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.2s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-fast/ultra-head-1.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.0s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too
+panel-fast/ultra-head-2.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in 14.5s)
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choice "required" too

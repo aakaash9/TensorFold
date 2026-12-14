@@ -1,0 +1,33 @@
+panel-default-1-base.out healthy ultra-base-1
+panel-default-1-base.out PASS ultra-base-1
+panel-default-1-base.out exit 0 min free 50.14359664916992
+panel-default-1-head.out healthy ultra-head-1
+panel-default-1-head.out PASS ultra-head-1
+panel-default-1-head.out exit 0 min free 57.588932037353516
+panel-default-2-base.out healthy ultra-base-2
+panel-default-2-base.out disconnect: first streamed content
+panel-default-2-base.out PASS ultra-base-2
+panel-default-2-base.out exit 0 min free 30.2056884765625
+panel-default-2-head.out healthy ultra-head-2
+panel-default-2-head.out disconnect: first streamed content
+panel-default-2-head.out PASS ultra-head-2
+panel-default-2-head.out exit 0 min free 29.04080581665039
+panel-fast-1-base.out healthy ultra-base-1
+panel-fast-1-base.out PASS ultra-base-1
+panel-fast-1-base.out exit 0 min free 55.85971450805664
+panel-fast-1-head.out healthy ultra-head-1
+panel-fast-1-head.out PASS ultra-head-1
+panel-fast-1-head.out exit 0 min free 55.912113189697266
+panel-fast-2-base.out healthy ultra-base-2
+panel-fast-2-base.out disconnect: first streamed content
+panel-fast-2-base.out PASS ultra-base-2
+panel-fast-2-base.out exit 0 min free 27.907615661621094
+panel-fast-2-head.out healthy ultra-head-2
+panel-fast-2-head.out disconnect: first streamed content
+panel-fast-2-head.out PASS ultra-head-2
+panel-fast-2-head.out exit 0 min free 26.02743148803711
+perf-default.out PASS perf-receipt 28f2d956fa84226e (golden=no, signed=no)
+perf-default.out speed gate did not pass
+perf-fast.out PASS perf-receipt fb871149d7a75d64 (golden=no, signed=no)
+perf-fast.out PASS perf-receipt fb871149d7a75d64 (golden=no, signed=no)
+perf-fast.out speed gate passed

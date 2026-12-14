@@ -1,0 +1,24 @@
+7816 (filtered) SUMMARY 24 kernels: 24 pass gates 1-4, 0 fail, 0 known findings; 23 controls: 23 red as planted, 0 missed; 0 limit problems; gates 1002 ms, limits 13 ms
+exact 256 cases, output guards intact
+default
+Target commits 66 drafter KV-only commits 14
+Matching byte digests {'logits': 57, 'conv': 66, 'recurrent': 66, 'ple': 66, 'kv': 80} bytes {'logits': 34268160, 'conv': 97320960, 'recurrent': 4152360960, 'ple': 9732096, 'kv': 46134272}
+Logit rows 69
+base warm reuse 48
+head warm reuse 48
+Lanes 1 matched 7
+Lanes 2 matched 8
+Cold 2048 TTFT [29.38, 28.526]
+ABBA {'mean_base_tok_s': 22.977, 'mean_head_tok_s': 23.228, 'gain_pct': 1.09, 'base_noise_pct': 1.195}
+fast
+Target commits 66 drafter KV-only commits 14
+Matching byte digests {'logits': 57, 'conv': 66, 'recurrent': 66, 'ple': 66, 'kv': 80} bytes {'logits': 34268160, 'conv': 97320960, 'recurrent': 4152360960, 'ple': 9732096, 'kv': 46134272}
+Logit rows 69
+base warm reuse 48
+head warm reuse 48
+Lanes 1 matched 7
+Lanes 2 matched 8
+Cold 2048 TTFT [13.736, 11.689]
+ABBA {'mean_base_tok_s': 36.378, 'mean_head_tok_s': 38.446, 'gain_pct': 5.685, 'base_noise_pct': 1.172}
+Default and fast state, logits and panel output hashes matched on both revisions.
+PASS exactness
