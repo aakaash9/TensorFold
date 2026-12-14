@@ -1,0 +1,63 @@
+balanced-repeat.out Candidate server adds --drafter for DSpark-16 v3 Q3
+balanced-repeat.out Candidate server adds --drafter for DSpark-16 v3 Q3
+balanced-repeat.out Candidate server adds --drafter for DSpark-16 v3 Q3
+balanced-repeat.out PASS perf-receipt b656f1dd889c6777 (golden=no, signed=no)
+balanced-repeat.out PASS perf-receipt b656f1dd889c6777 (golden=no, signed=no)
+balanced-repeat.out speed gate passed
+panel-balanced-base-1.out healthy balanced-base-1
+panel-balanced-base-1.out PASS balanced-base-1
+panel-balanced-base-1.out exit 0 min free 69.38488388061523
+panel-balanced-base-2.out healthy balanced-base-2
+panel-balanced-base-2.out disconnect: first streamed content
+panel-balanced-base-2.out PASS balanced-base-2
+panel-balanced-base-2.out exit 0 min free 42.55184555053711
+panel-balanced-lanes-1.out healthy balanced-lanes-1
+panel-balanced-lanes-1.out PASS balanced-lanes-1
+panel-balanced-lanes-1.out exit 0 min free 70.87731552124023
+panel-balanced-lanes-2.out healthy balanced-lanes-2
+panel-balanced-lanes-2.out disconnect: first streamed content
+panel-balanced-lanes-2.out PASS balanced-lanes-2
+panel-balanced-lanes-2.out exit 0 min free 46.034847259521484
+panel-balanced-stock-1.out healthy balanced-stock-1
+panel-balanced-stock-1.out PASS balanced-stock-1
+panel-balanced-stock-1.out exit 0 min free 69.54328155517578
+panel-balanced-stock-2.out healthy balanced-stock-2
+panel-balanced-stock-2.out disconnect: first streamed content
+panel-balanced-stock-2.out PASS balanced-stock-2
+panel-balanced-stock-2.out exit 0 min free 42.45771026611328
+panel-exl3-base-1.out healthy exl3-base-1
+panel-exl3-base-1.out PASS exl3-base-1
+panel-exl3-base-1.out exit 0 min free 69.47868728637695
+panel-exl3-lanes-1.out healthy exl3-lanes-1
+panel-exl3-lanes-1.out PASS exl3-lanes-1
+panel-exl3-lanes-1.out exit 0 min free 66.40975952148438
+panel-exl3-stock-1.out healthy exl3-stock-1
+panel-exl3-stock-1.out PASS exl3-stock-1
+panel-exl3-stock-1.out exit 0 min free 69.47055435180664
+panel-ultra-base-1.out healthy ultra-base-1
+panel-ultra-base-1.out PASS ultra-base-1
+panel-ultra-base-1.out exit 0 min free 65.73083877563477
+panel-ultra-lanes-1.out healthy ultra-lanes-1
+panel-ultra-lanes-1.out PASS ultra-lanes-1
+panel-ultra-lanes-1.out exit 0 min free 67.11688995361328
+panel-ultra-stock-1.out healthy ultra-stock-1
+panel-ultra-stock-1.out PASS ultra-stock-1
+panel-ultra-stock-1.out exit 0 min free 65.77067565917969
+perf-balanced.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-balanced.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-balanced.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-balanced.out PASS perf-receipt 57f9c753363b6360 (golden=no, signed=no)
+perf-balanced.out PASS perf-receipt 57f9c753363b6360 (golden=no, signed=no)
+perf-balanced.out speed gate passed
+perf-exl3.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-exl3.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-exl3.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-exl3.out PASS perf-receipt d0f82950b26da783 (golden=no, signed=no)
+perf-exl3.out PASS perf-receipt d0f82950b26da783 (golden=no, signed=no)
+perf-exl3.out speed gate passed
+perf-ultra.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-ultra.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-ultra.out Candidate server adds --drafter for DSpark-16 v3 Q3
+perf-ultra.out PASS perf-receipt ac2c447a3e82bb06 (golden=no, signed=no)
+perf-ultra.out PASS perf-receipt ac2c447a3e82bb06 (golden=no, signed=no)
+perf-ultra.out speed gate passed

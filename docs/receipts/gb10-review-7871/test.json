@@ -1,0 +1,14 @@
+{
+  "pr": 7871,
+  "base": "82540a56653177c0a70dfc904b0ecdd8fc661418",
+  "head": "aac1d02ba173e1b5e8365d4a7ded675914f4b7d1",
+  "merge_tree": "48dd8a948df3b0662373a6ddd613c9331b004f31",
+  "local_merge": "55a0d8747ba8b077360680df0b82211c6b8d5869",
+  "profile": "balanced",
+  "context": 1048576,
+  "profiles": [
+    "balanced",
+    "ultra",
+    "exl3"
+  ]
+}

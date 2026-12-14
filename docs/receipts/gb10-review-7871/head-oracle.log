@@ -1,0 +1,16 @@
+additional lane explicit=56305280 bytes, observed free-memory delta=57344000 bytes
+PASS DSpark-16 independent lane workspace
+absorbed 0, pos 0: cumulative mismatches=0
+absorbed 1, pos 1: cumulative mismatches=0
+absorbed 7, pos 8: cumulative mismatches=0
+absorbed 16, pos 24: cumulative mismatches=0
+absorbed 17, pos 41: cumulative mismatches=0
+absorbed 24, pos 65: cumulative mismatches=0
+absorbed 25, pos 90: cumulative mismatches=0
+absorbed 128, pos 218: cumulative mismatches=0
+absorbed 768, pos 986: cumulative mismatches=0
+absorbed 768, pos 1754: cumulative mismatches=0
+absorbed 768, pos 2522: cumulative mismatches=0
+absorbed 1, pos 2523: cumulative mismatches=0
+cases=72 tokens=480 mismatches=0
+PASS negative token control

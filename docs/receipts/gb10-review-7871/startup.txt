@@ -1,0 +1,18 @@
+tracebase-balanced-probe-1.server.log   context 1048576   drafts MTP + copies
+tracebase-exl3-probe-1.server.log   context 1048576   drafts copies only
+tracebase-ultra-probe-1.server.log   context 1048576   drafts MTP + copies
+tracehead-balanced-probe-1.server.log   context 1048576   drafts DSpark-16
+tracehead-exl3-probe-1.server.log   context 1048576   drafts DSpark-16
+tracehead-ultra-probe-1.server.log   context 1048576   drafts DSpark-16
+panel/balanced-base-1.log   context 1048576   drafts MTP + copies
+panel/balanced-base-2.log   context 1048576   drafts MTP + copies
+panel/balanced-lanes-1.log   context 1048576   drafts DSpark-16
+panel/balanced-lanes-2.log   context 1048576   drafts DSpark-16
+panel/balanced-stock-1.log   context 1048576   drafts MTP + copies
+panel/balanced-stock-2.log   context 1048576   drafts MTP + copies
+panel/exl3-base-1.log   context 1048576   drafts copies only
+panel/exl3-lanes-1.log   context 1048576   drafts DSpark-16
+panel/exl3-stock-1.log   context 1048576   drafts copies only
+panel/ultra-base-1.log   context 1048576   drafts MTP + copies
+panel/ultra-lanes-1.log   context 1048576   drafts DSpark-16
+panel/ultra-stock-1.log   context 1048576   drafts MTP + copies
