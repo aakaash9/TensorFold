@@ -1,0 +1,24 @@
+base-default-cold-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 104
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choi
+head-default-cold-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 104
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choi
+tracebase-default-trace-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 104
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choi
+tracehead-default-trace-1.server.log
+[tensorfold] serving Qwen4-35B-A3B-TFQ-Balanced at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 104
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choi
+panel/balanced-base-1.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choi
+panel/balanced-base-2.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choi
+panel/balanced-head-1.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choi
+panel/balanced-head-2.log
+[tensorfold] serving local-model at http://127.0.0.1:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 1048576; loaded in
+[tensorfold] request limits: images none, videos none; context 1048576 tokens; reply at most 1048575 tokens (4096 without max_tokens); tools accepted, tool_choi

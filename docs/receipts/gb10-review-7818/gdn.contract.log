@@ -1,0 +1,14 @@
+N/A  cuda affine4 MLP128 replacement bits: cluster path needs sm_90 or newer, this GPU is sm_121
+N/A  cuda affine4 MLP128 FP64: cluster path needs sm_90 or newer, this GPU is sm_121
+info: int4 kernels: prompt gate/up a block a 64-row item, prompt down 96 blocks
+PASS nonfinite cuda Qwen4 GDN silu weights11 conv production: 4 non-finite and 153596 finite outputs match the float64 classes
+PASS repeat cuda Qwen4 GDN silu weights11 conv production: five runs byte-identical (61440 bytes), inputs and guards untouched, no overlap
+PASS shapes cuda Qwen4 GDN silu weights11 conv production: 4 shapes within the float64 bound (worst 0.000 of the bound), 0 edges refused by the kernel
+N/A  sums cuda Qwen4 GDN silu weights11 conv production: declares none sums
+FAIL shapes cuda Qwen4 GDN silu weights11 conv tail: at 1x16x48 output 0 is 4.980469e-2 where float64 gives 6.738281e-2: inf of its bound
+CONTROL cuda Qwen4 GDN silu weights11 conv tail: red at shapes, as planted
+PASS limits live sm_121 most shared bytes a block (opt-in): the driver says 101376, the table 101376
+PASS limits live sm_121 threads a block: the driver says 1024, the table 1024
+INFO limits live: images built by nvcc 13.0, checked against nvcc 13.0's records
+PASS limits live qwen4_hc tf_qwen4_gdn_save_conv: 1024 threads launched, the driver allows 1024; 22 registers, 0 + 0 shared bytes (recorded 22, 0)
+(filtered) SUMMARY 1 kernels: 1 pass gates 1-4, 0 fail, 0 known findings; 1 controls: 1 red as planted, 0 missed; 0 limit problems; gates 125 ms, limits 0 ms

@@ -1,0 +1,78 @@
+stride=64536576 step=2146304
+control (width off by one): caught
+compared 5 cases, 5162926080 bytes: 0 differ
+pass 0 us 6.489572
+pass 1 us 6.153755
+pass 2 us 6.154022
+pass 3 us 6.153437
+pass 4 us 6.185915
+pass 5 us 6.152717
+pass 6 us 6.153542
+pass 0 us 4.092708
+pass 1 us 4.097802
+pass 2 us 4.094948
+pass 3 us 4.112442
+pass 4 us 4.095640
+pass 5 us 4.095347
+pass 6 us 4.095775
+rows 1: us a layer  copies 6.15  one plain launch 4.09
+pass 0 us 12.299058
+pass 1 us 12.279752
+pass 2 us 12.300258
+pass 3 us 12.300605
+pass 4 us 12.314232
+pass 5 us 12.302337
+pass 6 us 12.316897
+pass 0 us 4.099482
+pass 1 us 4.098628
+pass 2 us 4.099028
+pass 3 us 4.099348
+pass 4 us 4.099242
+pass 5 us 4.099295
+pass 6 us 4.099133
+rows 2: us a layer  copies 12.28  one plain launch 4.10
+pass 0 us 24.594995
+pass 1 us 24.612357
+pass 2 us 26.182388
+pass 3 us 24.608890
+pass 4 us 25.889215
+pass 5 us 24.595235
+pass 6 us 24.614170
+pass 0 us 4.099240
+pass 1 us 4.102468
+pass 2 us 4.110975
+pass 3 us 4.099242
+pass 4 us 4.099162
+pass 5 us 4.099348
+pass 6 us 4.099055
+rows 4: us a layer  copies 24.59  one plain launch 4.10
+pass 0 us 51.019387
+pass 1 us 51.015865
+pass 2 us 50.967172
+pass 3 us 50.987307
+pass 4 us 51.089065
+pass 5 us 50.975733
+pass 6 us 51.066133
+pass 0 us 4.137188
+pass 1 us 4.168388
+pass 2 us 4.131455
+pass 3 us 4.179402
+pass 4 us 4.159455
+pass 5 us 4.161695
+pass 6 us 4.143855
+rows 8: us a layer  copies 50.97  one plain launch 4.13
+pass 0 us 129.509085
+pass 1 us 129.485058
+pass 2 us 130.597650
+pass 3 us 129.753058
+pass 4 us 129.543165
+pass 5 us 129.469645
+pass 6 us 129.520498
+pass 0 us 8.212403
+pass 1 us 8.218803
+pass 2 us 8.208135
+pass 3 us 8.229898
+pass 4 us 8.215042
+pass 5 us 8.209150
+pass 6 us 8.225363
+rows 16: us a layer  copies 129.47  one plain launch 8.21

@@ -1,0 +1,25 @@
+gdn.out PASS limits live sm_121 threads a block: the driver says 1024, the table 1024
+gdn.out PASS limits live qwen4_hc tf_qwen4_gdn_save_conv: 1024 threads launched, the driver allows 1024; 22 registers, 0 + 0 shared bytes (recorded 22, 0)
+pass4.out PASS perf-receipt 1683e24bbd4b7c49 (golden=no, signed=no)
+pass4.out speed gate did not pass
+perf-1.out PASS perf-receipt 1f2cdb6e0cc5b49e (golden=no, signed=no)
+perf-1.out speed gate did not pass
+perf-2.out PASS perf-receipt 0ea40b0f9502c9e9 (golden=no, signed=no)
+perf-2.out speed gate did not pass
+perf-3.out PASS perf-receipt b7e77d9c2f943c9e (golden=no, signed=no)
+perf-3.out PASS perf-receipt b7e77d9c2f943c9e (golden=no, signed=no)
+perf-3.out speed gate passed
+check.log healthy balanced-base-1
+check.log PASS balanced-base-1
+check.log exit 0 min free 58.919342041015625
+check.log healthy balanced-head-1
+check.log PASS balanced-head-1
+check.log exit 0 min free 55.643123626708984
+check.log healthy balanced-base-2
+check.log disconnect: first streamed content
+check.log PASS balanced-base-2
+check.log exit 0 min free 27.26736068725586
+check.log healthy balanced-head-2
+check.log disconnect: first streamed content
+check.log PASS balanced-head-2
+check.log exit 0 min free 24.4881591796875

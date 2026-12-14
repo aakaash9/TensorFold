@@ -1,0 +1,17 @@
+{
+ "trace": [],
+ "requests": [
+  {
+   "tokens": 16,
+   "prompt_tokens": 2048,
+   "token_sha256": "7618a528fd3e59ce2bac5e723ea6112e30486e8f75f43ea711f1b289fa64c18b",
+   "output_sha256": "aa681c3d4fe92819c5e533a20058b93297e875b32f4379470611d2f796b1e8bf",
+   "cached_tokens": 0,
+   "ttft_s": 27.905979304981884,
+   "temperature": 0,
+   "draft": true,
+   "seed": 1234
+  }
+ ],
+ "extra": []
+}

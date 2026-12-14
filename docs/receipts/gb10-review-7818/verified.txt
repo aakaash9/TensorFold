@@ -1,0 +1,12 @@
+balanced 1 lanes 7 matched per arm
+balanced 2 lanes 8 matched per arm
+Matched hashes {'logits': 73, 'conv': 68, 'recurrent': 68, 'ple': 68, 'kv': 84}
+Partial target commits 7
+GDN frame pairs 9270 launch counts {'GDNROUTE kernel': 2040}
+(filtered) SUMMARY 1 kernels: 1 pass gates 1-4, 0 fail, 0 known findings; 1 controls: 1 red as planted, 0 missed; 0 limit problems; gates 125 ms, limits 0 ms
+Cold 2K 28.956702006980777 27.905979304981884
+pass1-receipt.json {'mean_base_tok_s': 23.392, 'mean_head_tok_s': 23.776, 'gain_pct': 1.644, 'base_noise_pct': 2.174}
+pass2-receipt.json {'mean_base_tok_s': 23.759, 'mean_head_tok_s': 23.78, 'gain_pct': 0.09, 'base_noise_pct': 0.16}
+pass3-receipt.json {'mean_base_tok_s': 23.699, 'mean_head_tok_s': 23.82, 'gain_pct': 0.511, 'base_noise_pct': 0.313}
+pass4-receipt.json {'mean_base_tok_s': 23.602, 'mean_head_tok_s': 23.763, 'gain_pct': 0.682, 'base_noise_pct': 0.714}
+PASS equality

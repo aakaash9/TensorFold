@@ -1,0 +1,268 @@
+{
+  "439d9b8deb85346dea9970629eab46f46b44e9ba": {
+    "config.json": [
+      3831,
+      "9158e5703f20a821b60b0b32ee7f56c228a4ca29"
+    ],
+    "model-00032-of-00033.safetensors": [
+      3983571640,
+      "8b1e94aea5e9092801b0fa849c2d49bf81392c9afc783a76ba04667f459cd2ca"
+    ],
+    "model-00033-of-00033.safetensors": [
+      1775812056,
+      "f0a4425c3f49eeae2ef8c75f4f9b9be314281f179d9f09af378951cb9c7f8089"
+    ],
+    "model.safetensors.index.json": [
+      139614,
+      "63624f4b2fc9670c0642b9fe26705934223269ec"
+    ],
+    "moe_L00.tffp5": [
+      356466688,
+      "555ffe5bd321528185ea68ced86ca28fc63bad5cfcf9f5863d1ea37d9974dbb6"
+    ],
+    "moe_L01.tffp5": [
+      356466688,
+      "c8cf3d24d1299c93620c8cd1e4cdad4fb198d9d15d3d87f5b75ac05e888c6b82"
+    ],
+    "moe_L02.tffp5": [
+      356466688,
+      "b47a26f432104bd727e57a83ed128360544630acc7ae491e5df5ff42aef2614d"
+    ],
+    "moe_L03.tffp5": [
+      356466688,
+      "8c7a084d61f33cef1b0d50b70442f183bb1800c40d4e24bb42490af0cfb43ab0"
+    ],
+    "moe_L04.tffp5": [
+      356466688,
+      "9b3ff17463aa089b64329682b0a2f684eaf784a4bfa1b4bae965e3310298098a"
+    ],
+    "moe_L05.tffp5": [
+      356466688,
+      "8a056732637c37c2fee3af4ba95b09e3a38ab991e17b416701236792e199a1a6"
+    ],
+    "moe_L06.tffp5": [
+      356466688,
+      "f0b986982d600f5cb5d3240c38bcfeadb17b955130c3e2baf7ac13a726110fc4"
+    ],
+    "moe_L07.tffp5": [
+      356466688,
+      "b933a5f19eb112c9457c18854c4e0d8ec49507d54182ced7f5ca332614a485dc"
+    ],
+    "moe_L08.tffp5": [
+      356466688,
+      "2e5c0f0883f97460bcd7ab965e866fa72a49a7b1bdef211e2ccf729fb2a734e0"
+    ],
+    "moe_L09.tffp5": [
+      356466688,
+      "b9e1774ba9e7211c46f623b24aca61f371bf3d3ea0bade200c941f16b2ee9b84"
+    ],
+    "moe_L10.tffp5": [
+      356466688,
+      "d3b84825fd058aeaee1acc2c5de95213155ad4df2a0026386e9b6a952a7d1f69"
+    ],
+    "moe_L11.tffp5": [
+      356466688,
+      "e57c6c964cbc7ebe940db4eefaec92ab6406b9331234ba2e91b7e7da1b0ede8f"
+    ],
+    "moe_L12.tffp5": [
+      356466688,
+      "fe9c3b364c61db4920c0f66376dc564f831ca5ebba245672f542919b60d448ad"
+    ],
+    "moe_L13.tffp5": [
+      356466688,
+      "ad6b2f3439d457d5f5b6df0e7648a98dc438595b803c841f5eecf56db89c4a75"
+    ],
+    "moe_L14.tffp5": [
+      356466688,
+      "af78e716a56c068d4be60fb8f5c3042e4f297c4db350336fa1e3d05d03777f4d"
+    ],
+    "moe_L15.tffp5": [
+      356466688,
+      "45618ae28a48a98fcc64953175beaa92b449db488d349dfab0b3d288ef2a377e"
+    ],
+    "moe_L16.tffp5": [
+      356466688,
+      "c7b015fde4e9bb3be5b7cfecb6f86e2d6d5cecb1cffe3f5dfa863e5f9971993e"
+    ],
+    "moe_L17.tffp5": [
+      356466688,
+      "060dd1e954a6a93719b68b1799301de57accb7d9f120cf50f97cc1ddaad6c207"
+    ],
+    "moe_L18.tffp5": [
+      356466688,
+      "3c91e753e59b451fe98d9f37231c32234c5068ec0d33abaa12794aa83169576b"
+    ],
+    "moe_L19.tffp5": [
+      356466688,
+      "1b86536d692fe9f5fff41927d44b76c2a3eb5ee5fe92c83e63b952b8bb931fdc"
+    ],
+    "moe_L20.tffp5": [
+      356466688,
+      "4dc6c036636c11679acc2e6a285bca79e8ef494279584e7b36acf1c656cc8c95"
+    ],
+    "moe_L21.tffp5": [
+      356466688,
+      "8f6eaa22f6a64f81ac18b7264b8b894d9f19cda2f0d8373e1947a1fcde7ce635"
+    ],
+    "moe_L22.tffp5": [
+      356466688,
+      "4619b42d220d2b31c27f0c02b7fe6affa0da4dbd6db39ae01b272e1835f83448"
+    ],
+    "moe_L23.tffp5": [
+      356466688,
+      "596064b0ca7d1906033ff14875aa719d77076d10bd24f88680991fba2586dfff"
+    ],
+    "moe_L24.tffp5": [
+      356466688,
+      "1ef7bf4caddc03fcad5a300c1b37b62e80bbfa5c0391382a9f82389d8b2cc2af"
+    ],
+    "moe_L25.tffp5": [
+      356466688,
+      "1c3b1389ff1f57ac8db5bf742ad1cd90016c72c07cea1c4fec9c8c9ab933fa21"
+    ],
+    "moe_L26.tffp5": [
+      356466688,
+      "e766abce9e9571c6c2fe6e11fbd5dc04ed30ccc7f4effa008a250ef032863527"
+    ],
+    "moe_L27.tffp5": [
+      356466688,
+      "244c70c9e2c08d3f91e91b4d9c5cbcffe8ce61a9afdb24149fcc8d2b2cb9dea1"
+    ],
+    "moe_L28.tffp5": [
+      356466688,
+      "eb2b72b1343fee504be9120287031937d2f92161bf65d355ad4bdc79f21f699e"
+    ],
+    "moe_L29.tffp5": [
+      356466688,
+      "ab801cafeb353754eed0584c7165889713197c3d9a9e835791dd10b17c80c76b"
+    ],
+    "moe_L30.tffp5": [
+      356466688,
+      "0ac86f95f8251462c3b2b24afcd9f3ec09643959b3ede00d1d0682f0b63d6b48"
+    ],
+    "moe_L31.tffp5": [
+      356466688,
+      "bb3eeeb93994bff42e0532c9200393f5a6541fc673883c191327449d68ff65d8"
+    ],
+    "moe_L32.tffp5": [
+      356466688,
+      "575c9cf7ccffefbad69c4c0ac8607895b59a714179a142821ad233ce8d57ef66"
+    ],
+    "moe_L33.tffp5": [
+      356466688,
+      "b3c61eb8f22474e3b87dea8cb7a432cdd6b9a57342bab0a99b5f6a20475f53f5"
+    ],
+    "moe_L34.tffp5": [
+      356466688,
+      "16c344b8bf681de45fa083ef49fd331ac4fbffb853623dddd38a44f04dd8cf89"
+    ],
+    "moe_L35.tffp5": [
+      356466688,
+      "5179341d9f2ff0f1699feaf0c439068dc9f2d412f8346a4b964a49a7d5c24a9b"
+    ],
+    "moe_L36.tffp5": [
+      356466688,
+      "f868821e20922f40f32b42489a8c192d9d2c5e9a0be376ea158b16afe41319bf"
+    ],
+    "moe_L37.tffp5": [
+      356466688,
+      "903d197ca2c35b1625afebbaa565ea6e048ef0f81a5326b87b0c4b400d3a264d"
+    ],
+    "moe_L38.tffp5": [
+      356466688,
+      "f1bdcbb5972bc160018ec6046c3bbf0fda8235edfc7e17655a95f73c76bd7bc9"
+    ],
+    "moe_L39.tffp5": [
+      356466688,
+      "d293c66748aa366d4fe1dfca88a01df7a85ed2b2535d9d650c433954f432d324"
+    ],
+    "ngram-fp8-01.safetensors": [
+      2560060114,
+      "3966f28da2af490e41882f05e17dc3e48ac2541310eb9996efe6cb8d96dbf5bc"
+    ],
+    "ngram-fp8-02.safetensors": [
+      2560059976,
+      "72bdb182807b69f88aa90f724e54d034eb0793dc4b69b71bdcbf35c1049f211f"
+    ],
+    "ngram-fp8-03.safetensors": [
+      2560059976,
+      "a12bcb74bf3ee14a0f5365d0492b59b31a5b74d43bc36a343d60ff236c8bacbc"
+    ],
+    "ngram-fp8-04.safetensors": [
+      2560059976,
+      "26f835dbbb1aea0e05552b4f514e4c6df53b3b921da15779b2e5c740d845cfba"
+    ],
+    "ngram-fp8-05.safetensors": [
+      2560059976,
+      "44fb754c80d7c8d00ba7222f24e79f942d8bbaf769c45b0a82826e5c826b2ca3"
+    ],
+    "ngram-fp8-06.safetensors": [
+      2560059976,
+      "b8e36d7492ae6e2483afff2ac37c32ac30ff30a897e5e3bdd8bb94ac86396691"
+    ],
+    "ngram-fp8-07.safetensors": [
+      2560059984,
+      "54fb377ea46cb6262f0c8422c4e9dac8eb4a7c658fd21e30cd9dfe7e09fe0a2b"
+    ],
+    "ngram-fp8-08.safetensors": [
+      2560059992,
+      "4c9738fff10214ac4b0a8fd177329614bf0eb1914340dc2b19c0b71e76f04fa8"
+    ],
+    "residual-11.safetensors": [
+      24062424,
+      "d7fc79fef800d3e193541ecf3509fd1aed6cf6c536eaee2a37bebbd788df31e6"
+    ],
+    "residual-17.safetensors": [
+      65696,
+      "6931ba39b95752eca3c57d380ced202c4aba69225e577bcff2239dfd0436968d"
+    ],
+    "residual-19.safetensors": [
+      16777384,
+      "2321a69829743721ab7e6638670797f8a38ddc3822ee4289f4afe27b5f5d0713"
+    ],
+    "residual-20.safetensors": [
+      2163008,
+      "07f63d6ae0e711bcb0326c383cced919430184f5b22e354b06900d8474c62d24"
+    ],
+    "residual-21.safetensors": [
+      4194496,
+      "7b6beac3565df9204698dd521b3ba9e6ccfa1ed66aba5aa1ccea331a44d04eb6"
+    ],
+    "residual-23.safetensors": [
+      16552,
+      "a4c58c6f0daf8d1fbe383eb70c6d0fe9f313403a54efc4916ade3e985250ea2c"
+    ],
+    "residual-25.safetensors": [
+      1048728,
+      "cd7efdb96f8e86b4b2a4acb08065b85ae12fa9927ede60da5df5642c838aeb87"
+    ],
+    "residual-27.safetensors": [
+      71303632,
+      "f81b73321b202a11823c786b9856e4c4ba8a997efea5b80c93037f2cf4d15e95"
+    ],
+    "residual-28.safetensors": [
+      2097328,
+      "d81464e809bb1d8a4918804b8408e1e21a97159ac7cefc31994170eb058e282b"
+    ],
+    "residual-29.safetensors": [
+      65720,
+      "65cd1f510a3d50ee7c583f58e22ef0a1b18ad5550496f53f3c32cf0755a43808"
+    ],
+    "residual-30.safetensors": [
+      16552,
+      "212c43830ff72bb3bf5a6fdbc69b17ac94b5aea5b657c5329ba4cd054d915910"
+    ],
+    "residual-31.safetensors": [
+      2380068200,
+      "7e7e48a235706370b444aaa73e429f3f4625727c0d93fa65e0cf216dd610fcf4"
+    ],
+    "tokenizer-compat/chat_template.jinja": [
+      11897,
+      "b197b4ac286fe3d94b5958305738eb4467f7fd0c"
+    ],
+    "tokenizer.json": [
+      13305274,
+      "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+    ]
+  }
+}
