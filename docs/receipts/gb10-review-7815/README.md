@@ -22,3 +22,9 @@ All three receipts passed the standard public check. The isolated Ultra result i
 Run `python3 compare.py` here for the saved comparisons. Use `python3 tools/perf_receipt.py verify PATH` from the tested tree for the standard public check. The speed gate requires a gain above both 0.5% and the baseline spread. Private golden references are maintained upstream.
 
 [Git identities](test.json) identify the clean merge and main. Both built with `zig build -Dgpu=spark -Dnvcc=/usr/local/cuda/bin/nvcc -j5` using Zig 0.17.0 and CUDA 13.0.88. All ABBA runs used one lane, a 1,048,576-token limit, default projections, the default receipt pack, disabled prompt caching, `--draft --check-draft` and the same checkpoint on both sides. The context figure is capacity. Exact input lengths are in the recorded requests. Only diagnostic builds used the included probes. [Image digests](confirmation.txt) compare their projection and hyper-connection kernels against the timed builds.
+
+### Live cancellation on Balanced
+
+The [disconnect probe](cancel/cancel.py) closed a 512-token stream after the first content, then issued the original request and a fresh control. Both arms restored the same 65,673,216-byte snapshot during the interrupted request and reused 48 tokens after it. Every snapshot transfer compared the source and destination bytes for each frame and KV region. All 445 trace entries matched across the four requests, including 19 on the interrupted stream. The resumed text matched the cold control.
+
+An initial capture sampled the log while background snapshot work was finishing. The repeat waited for a quiet log after each request. Run `python3 cancel/cancelcheck.py` to compare the repeated traces. [The hook](cancel/addsnapshot.py) ran only on copies of the two diagnostic builds.
